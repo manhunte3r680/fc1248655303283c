@@ -1,0 +1,349 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 702
+PlayResY: 576
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,38,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:01:26.81,0:01:28.37,Default,,0,0,0,,In our last episode:
+Dialogue: 0,0:01:28.45,0:01:30.85,Default,,0,0,0,,Bloom, Flora, and the Specialists
+Dialogue: 0,0:01:30.93,0:01:33.73,Default,,0,0,0,,bought a powerful team\Nof Techno-Ninjas
+Dialogue: 0,0:01:33.81,0:01:36.49,Default,,0,0,0,,in Sky's home Kingdom of Eraklyon.
+Dialogue: 0,0:01:36.57,0:01:38.33,Default,,0,0,0,,After many setbacks,
+Dialogue: 0,0:01:38.41,0:01:40.49,Default,,0,0,0,,they saved Princess Diaspro.
+Dialogue: 0,0:01:40.57,0:01:41.97,Default,,0,0,0,,At Alfea,
+Dialogue: 0,0:01:42.05,0:01:43.93,Default,,0,0,0,,Musa had a showdown with Stormy
+Dialogue: 0,0:01:44.01,0:01:45.57,Default,,0,0,0,,and managed to beat her.
+Dialogue: 0,0:01:45.65,0:01:48.65,Default,,0,0,0,,Stormy swore revenge.
+Dialogue: 0,0:01:57.65,0:02:00.21,Default,,0,0,0,,MUSA: Have you ever been scared\Nby silence?
+Dialogue: 0,0:02:01.93,0:02:03.33,Default,,0,0,0,,In a few hours,
+Dialogue: 0,0:02:03.41,0:02:05.69,Default,,0,0,0,,there will be a great concert\Nat Red Fountain...
+Dialogue: 0,0:02:05.77,0:02:07.29,Default,,0,0,0,,and I'll be performing.
+Dialogue: 0,0:02:08.61,0:02:10.73,Default,,0,0,0,,MUSA CLEARS HER THROAT
+Dialogue: 0,0:02:18.61,0:02:20.49,Default,,0,0,0,,Bloom thinks my voice is fantastic
+Dialogue: 0,0:02:20.57,0:02:22.61,Default,,0,0,0,,and that the audience will cheer,
+Dialogue: 0,0:02:22.69,0:02:25.57,Default,,0,0,0,,dance and sing along with me.
+Dialogue: 0,0:02:25.65,0:02:27.33,Default,,0,0,0,,She's convinced that tonight,
+Dialogue: 0,0:02:27.41,0:02:29.49,Default,,0,0,0,,the lights of my career\Nwill be switched on,
+Dialogue: 0,0:02:29.57,0:02:31.73,Default,,0,0,0,,one after another.
+Dialogue: 0,0:02:40.61,0:02:42.01,Default,,0,0,0,,I remember,
+Dialogue: 0,0:02:42.09,0:02:44.21,Default,,0,0,0,,you once told me that,\Nto be able to sing,
+Dialogue: 0,0:02:44.29,0:02:46.33,Default,,0,0,0,,you have to trust your audience.
+Dialogue: 0,0:03:13.77,0:03:16.61,Default,,0,0,0,,Mom. How did you feel the first time\Nyou were on stage?
+Dialogue: 0,0:03:16.69,0:03:21.45,Default,,0,0,0,,SINGING
+Dialogue: 0,0:03:21.53,0:03:23.65,Default,,0,0,0,,APPLAUSE AND CHEERING
+Dialogue: 0,0:03:25.73,0:03:27.13,Default,,0,0,0,,Congratulations.
+Dialogue: 0,0:03:27.21,0:03:30.73,Default,,0,0,0,,Your student shows amazing\Nartistic maturity for her age.
+Dialogue: 0,0:03:30.81,0:03:32.21,Default,,0,0,0,,Well, she works hard
+Dialogue: 0,0:03:32.29,0:03:33.97,Default,,0,0,0,,and has a great natural gift\Nfor music,
+Dialogue: 0,0:03:34.05,0:03:35.65,Default,,0,0,0,,which is quite rare!
+Dialogue: 0,0:03:35.73,0:03:37.81,Default,,0,0,0,,These flowers are for you, mother.
+Dialogue: 0,0:03:37.89,0:03:40.25,Default,,0,0,0,,I wish my debut\Ncould be like yours.
+Dialogue: 0,0:03:40.33,0:03:41.73,Default,,0,0,0,,Unfortunately,
+Dialogue: 0,0:03:41.81,0:03:43.49,Default,,0,0,0,,you won't be able to see me\Ntonight...
+Dialogue: 0,0:03:43.57,0:03:45.85,Default,,0,0,0,,but I'll be singing for you.
+Dialogue: 0,0:03:58.33,0:04:00.41,Default,,0,0,0,,Argh... Musa!
+Dialogue: 0,0:04:01.49,0:04:03.81,Default,,0,0,0,,I sure hope you're ready\Nfor your concert...
+Dialogue: 0,0:04:04.85,0:04:07.77,Default,,0,0,0,,because it'll be an evening\Nyou won't soon forget.
+Dialogue: 0,0:04:12.09,0:04:13.61,Default,,0,0,0,,Hm!
+Dialogue: 0,0:04:26.13,0:04:27.73,Default,,0,0,0,,Musa, you're done!
+Dialogue: 0,0:04:27.81,0:04:29.61,Default,,0,0,0,,EVIL LAUGHTER
+Dialogue: 0,0:04:39.17,0:04:41.57,Default,,0,0,0,,Of course,\NI'll win the Secret Chalice tonight,
+Dialogue: 0,0:04:41.65,0:04:43.81,Default,,0,0,0,,but only if I get a kiss\Nfor good luck.
+Dialogue: 0,0:04:43.89,0:04:45.69,Default,,0,0,0,,- Hahaha...\N- Mm Let's see,
+Dialogue: 0,0:04:45.77,0:04:48.25,Default,,0,0,0,,do you like strawberry lipstick?
+Dialogue: 0,0:04:48.33,0:04:51.05,Default,,0,0,0,,Or are you a cherry type of guy?
+Dialogue: 0,0:04:51.13,0:04:53.69,Default,,0,0,0,,Boy! Do I ever love being me!
+Dialogue: 0,0:04:54.77,0:04:56.45,Default,,0,0,0,,Huh?
+Dialogue: 0,0:04:56.53,0:04:57.93,Default,,0,0,0,,What's this? Lipstick?
+Dialogue: 0,0:04:58.01,0:04:59.81,Default,,0,0,0,,That's not what I asked for.
+Dialogue: 0,0:04:59.89,0:05:01.41,Default,,0,0,0,,Ahh! Ooh! Hey, beautiful.
+Dialogue: 0,0:05:01.49,0:05:02.89,Default,,0,0,0,,Do I know you?
+Dialogue: 0,0:05:02.97,0:05:06.29,Default,,0,0,0,,I'm looking for someone\Nto cheer for me in the finals.
+Dialogue: 0,0:05:06.37,0:05:07.53,Default,,0,0,0,,Get lost!
+Dialogue: 0,0:05:07.61,0:05:08.77,Default,,0,0,0,,Uh, but I...
+Dialogue: 0,0:05:10.73,0:05:12.93,Default,,0,0,0,,DANCE MUSIC
+Dialogue: 0,0:05:34.25,0:05:35.97,Default,,0,0,0,,One, two, three, four!
+Dialogue: 0,0:06:10.41,0:06:12.85,Default,,0,0,0,,One, two, three, four...
+Dialogue: 0,0:06:54.09,0:06:56.89,Default,,0,0,0,,I had practiced day and night\Nfor the concert...
+Dialogue: 0,0:06:56.97,0:06:59.85,Default,,0,0,0,,but not everything\Nwas going to go smoothly!
+Dialogue: 0,0:06:59.93,0:07:01.57,Default,,0,0,0,,Mph...
+Dialogue: 0,0:07:01.65,0:07:04.69,Default,,0,0,0,,#Under a sky\Nwithout moon and stars
+Dialogue: 0,0:07:05.69,0:07:08.09,Default,,0,0,0,,Ahh! There you are!
+Dialogue: 0,0:07:11.13,0:07:12.13,Default,,0,0,0,,Bravo!
+Dialogue: 0,0:07:12.21,0:07:14.57,Default,,0,0,0,,Brilliant...\Nfor the twenty-third time in a row.
+Dialogue: 0,0:07:14.65,0:07:17.29,Default,,0,0,0,,Now, let's break for a snack,\Nwe all need refuelling.
+Dialogue: 0,0:07:17.37,0:07:18.93,Default,,0,0,0,,Not yet. Hand me the sax.
+Dialogue: 0,0:07:19.01,0:07:20.85,Default,,0,0,0,,I just want to go over it\Nonce more.
+Dialogue: 0,0:07:20.93,0:07:22.09,Default,,0,0,0,,Woah!
+Dialogue: 0,0:07:23.17,0:07:25.93,Default,,0,0,0,,Are you nuts?!\NThis saxophone costs a fortune!
+Dialogue: 0,0:07:26.01,0:07:27.97,Default,,0,0,0,,Musa! look who's here.
+Dialogue: 0,0:07:28.05,0:07:29.53,Default,,0,0,0,,Daddy!
+Dialogue: 0,0:07:29.61,0:07:31.09,Default,,0,0,0,,Surprise!
+Dialogue: 0,0:07:31.17,0:07:33.85,Default,,0,0,0,,Ahh! Musa! My little girl.
+Dialogue: 0,0:07:33.93,0:07:35.33,Default,,0,0,0,,Mm
+Dialogue: 0,0:07:35.41,0:07:37.65,Default,,0,0,0,,Hmm.\NMusa's portly little daddy-kins!
+Dialogue: 0,0:07:37.73,0:07:40.09,Default,,0,0,0,,Very interesting.
+Dialogue: 0,0:07:40.17,0:07:41.97,Default,,0,0,0,,Faragonda invited me here.
+Dialogue: 0,0:07:42.05,0:07:44.45,Default,,0,0,0,,She said my girl\Nis up to great things.
+Dialogue: 0,0:07:44.53,0:07:47.69,Default,,0,0,0,,But I thought I'd find you\Nstudying here at Alfea.
+Dialogue: 0,0:07:47.77,0:07:51.13,Default,,0,0,0,,A great concert will be given\Nat the end of the annual tournament.
+Dialogue: 0,0:07:51.21,0:07:53.45,Default,,0,0,0,,And, since Musa\Nis seriously considering
+Dialogue: 0,0:07:53.53,0:07:55.09,Default,,0,0,0,,becoming a professional singer,
+Dialogue: 0,0:07:55.17,0:07:57.45,Default,,0,0,0,,I thought\Nit would be a perfect opportunity.
+Dialogue: 0,0:07:57.53,0:07:58.93,Default,,0,0,0,,And I appreciate that!
+Dialogue: 0,0:07:59.01,0:08:01.29,Default,,0,0,0,,But I didn't think\Nyou were gonna come, daddy...
+Dialogue: 0,0:08:01.37,0:08:04.65,Default,,0,0,0,,- Oh. Hmm...\N- Dad... what's wrong?
+Dialogue: 0,0:08:04.73,0:08:07.69,Default,,0,0,0,,Musa, you're still\Nthinking of becoming a singer.
+Dialogue: 0,0:08:09.49,0:08:11.05,Default,,0,0,0,,Yes. I want to do it.
+Dialogue: 0,0:08:11.13,0:08:12.53,Default,,0,0,0,,For me and Mom.
+Dialogue: 0,0:08:12.61,0:08:15.81,Default,,0,0,0,,Musa, we have things to discuss,\Nand in private please.
+Dialogue: 0,0:08:29.45,0:08:31.77,Default,,0,0,0,,At this point,\NDad had already met Riven.
+Dialogue: 0,0:08:31.85,0:08:33.29,Default,,0,0,0,,He was quick to dismiss him.
+Dialogue: 0,0:08:33.37,0:08:36.45,Default,,0,0,0,,But how can he judge someone\Nhe's seen for two seconds?
+Dialogue: 0,0:08:38.49,0:08:40.97,Default,,0,0,0,,He's a disrespectful, arrogant rebel
+Dialogue: 0,0:08:41.05,0:08:43.01,Default,,0,0,0,,who has no sense of responsibility.
+Dialogue: 0,0:08:43.09,0:08:44.53,Default,,0,0,0,,That's not true!
+Dialogue: 0,0:08:44.61,0:08:46.17,Default,,0,0,0,,Everybody says so.
+Dialogue: 0,0:08:46.25,0:08:48.49,Default,,0,0,0,,He has a rivalry thing with Sky,\Nthat's all!
+Dialogue: 0,0:08:48.57,0:08:51.61,Default,,0,0,0,,Couldn't you have picked a Prince,\Nat least?
+Dialogue: 0,0:08:51.69,0:08:53.61,Default,,0,0,0,,Well, Riven might not be easy\Nto get along with,
+Dialogue: 0,0:08:53.69,0:08:55.33,Default,,0,0,0,,but at least he's honest.
+Dialogue: 0,0:08:56.53,0:08:59.13,Default,,0,0,0,,Mom, what's wrong\Nwith trying to follow your dreams?
+Dialogue: 0,0:08:59.21,0:09:00.73,Default,,0,0,0,,Isn't that what you and daddy did?
+Dialogue: 0,0:09:00.81,0:09:02.57,Default,,0,0,0,,You lives solely for music.
+Dialogue: 0,0:09:02.65,0:09:04.17,Default,,0,0,0,,Believe you me, young lady!
+Dialogue: 0,0:09:04.25,0:09:06.77,Default,,0,0,0,,This will be\Nyour first and last concert!
+Dialogue: 0,0:09:06.85,0:09:08.13,Default,,0,0,0,,Huh! What?!
+Dialogue: 0,0:09:08.21,0:09:10.09,Default,,0,0,0,,How can you say that?\NMusic was your life!
+Dialogue: 0,0:09:10.17,0:09:11.77,Default,,0,0,0,,I'm talking about your life!
+Dialogue: 0,0:09:11.85,0:09:13.85,Default,,0,0,0,,Where do you think\Nall that dancing will get you
+Dialogue: 0,0:09:13.93,0:09:15.69,Default,,0,0,0,,when you're thirty\Nor forty years old?
+Dialogue: 0,0:09:15.77,0:09:17.21,Default,,0,0,0,,How will you support a family?
+Dialogue: 0,0:09:17.29,0:09:20.29,Default,,0,0,0,,I want to be a singer,\Nnot a dancer, okay?
+Dialogue: 0,0:09:20.37,0:09:22.65,Default,,0,0,0,,And that's exactly\Nwhat I cannot let happen.
+Dialogue: 0,0:09:22.73,0:09:24.85,Default,,0,0,0,,Do you think\NI enjoy arguing with you?
+Dialogue: 0,0:09:24.93,0:09:27.93,Default,,0,0,0,,Maybe! Why else would you be\Nstressing yourself out like this.
+Dialogue: 0,0:09:28.01,0:09:29.05,Default,,0,0,0,,You like being angry?
+Dialogue: 0,0:09:29.13,0:09:31.93,Default,,0,0,0,,What happened to your mother\Nhasn't taught you much, has it?
+Dialogue: 0,0:09:32.01,0:09:34.57,Default,,0,0,0,,You and mom taught me\Nto believe in my dreams
+Dialogue: 0,0:09:34.65,0:09:36.13,Default,,0,0,0,,and to fight for them. Argh!
+Dialogue: 0,0:09:36.21,0:09:37.53,Default,,0,0,0,,How could you forget that?!
+Dialogue: 0,0:09:37.61,0:09:39.81,Default,,0,0,0,,You shouldn't have said that Musa.
+Dialogue: 0,0:09:39.89,0:09:41.37,Default,,0,0,0,,You leave me no choice:
+Dialogue: 0,0:09:41.45,0:09:43.21,Default,,0,0,0,,I'm transferring you\Nto another school.
+Dialogue: 0,0:09:43.29,0:09:45.29,Default,,0,0,0,,I'm sorry, but one day,\Nyou'll understand.
+Dialogue: 0,0:09:45.37,0:09:47.21,Default,,0,0,0,,MUSA SOBS
+Dialogue: 0,0:09:49.97,0:09:52.33,Default,,0,0,0,,If you want to talk,\NI'm right here, okay?
+Dialogue: 0,0:09:54.33,0:09:56.01,Default,,0,0,0,,My dad was a young musician
+Dialogue: 0,0:09:56.09,0:09:58.17,Default,,0,0,0,,who happened to\Nsee my mom's first concert...
+Dialogue: 0,0:09:58.25,0:10:00.45,Default,,0,0,0,,Hey! Uh...Hi!
+Dialogue: 0,0:10:00.53,0:10:02.93,Default,,0,0,0,,You see, I wrote this piece\Nfor cello and voice
+Dialogue: 0,0:10:03.01,0:10:05.09,Default,,0,0,0,,and I was wondering\Nif you might wanna sing it,
+Dialogue: 0,0:10:05.17,0:10:06.57,Default,,0,0,0,,- so that I uh...\N- All right.
+Dialogue: 0,0:10:06.65,0:10:08.77,Default,,0,0,0,,But I'm going back home\Ntomorrow afternoon...
+Dialogue: 0,0:10:08.85,0:10:10.89,Default,,0,0,0,,How about... tomorrow morning?
+Dialogue: 0,0:10:12.57,0:10:15.41,Default,,0,0,0,,In fact, Dad hadn't composed\Nanything at all!
+Dialogue: 0,0:10:15.49,0:10:18.33,Default,,0,0,0,,So he had to write the whole song\Nin one night!
+Dialogue: 0,0:10:20.33,0:10:22.13,Default,,0,0,0,,The piece was nothing special,
+Dialogue: 0,0:10:22.21,0:10:24.37,Default,,0,0,0,,but mom liked to sing it anyway.
+Dialogue: 0,0:10:25.65,0:10:28.13,Default,,0,0,0,,Mom and dad\Nhad a storybook romance.
+Dialogue: 0,0:10:28.21,0:10:29.77,Default,,0,0,0,,They were so in love!
+Dialogue: 0,0:10:29.85,0:10:32.49,Default,,0,0,0,,They lived and worked\Nside by side...
+Dialogue: 0,0:10:32.57,0:10:34.81,Default,,0,0,0,,but after a while,\Nwork became scarce
+Dialogue: 0,0:10:34.89,0:10:37.69,Default,,0,0,0,,and their music careers\Ndidn't pay enough.
+Dialogue: 0,0:10:37.77,0:10:41.33,Default,,0,0,0,,Dad wanted nothing more than\Nto see mom fulfil her dreams.
+Dialogue: 0,0:10:41.41,0:10:43.53,Default,,0,0,0,,And that's when you\Ncame into the picture?
+Dialogue: 0,0:10:45.85,0:10:47.53,Default,,0,0,0,,Even though they were very poor,
+Dialogue: 0,0:10:47.61,0:10:49.65,Default,,0,0,0,,they were very happy to have me.
+Dialogue: 0,0:10:50.77,0:10:52.61,Default,,0,0,0,,Dad used to say that\Nthe day I was born
+Dialogue: 0,0:10:52.69,0:10:55.01,Default,,0,0,0,,was the happiest of his life.
+Dialogue: 0,0:10:55.09,0:10:58.37,Default,,0,0,0,,MUSA'S MOM GASPS IN PAIN
+Dialogue: 0,0:10:58.45,0:11:01.01,Default,,0,0,0,,Wanin! Wanin...
+Dialogue: 0,0:11:02.73,0:11:04.33,Default,,0,0,0,,Wanin.
+Dialogue: 0,0:11:09.45,0:11:11.05,Default,,0,0,0,,They what? What happened?
+Dialogue: 0,0:11:11.13,0:11:12.29,Default,,0,0,0,,Mom got sick.
+Dialogue: 0,0:11:12.37,0:11:14.33,Default,,0,0,0,,We barely had enough money\Nto buy food,
+Dialogue: 0,0:11:14.41,0:11:15.85,Default,,0,0,0,,so never mind medicine!
+Dialogue: 0,0:11:15.93,0:11:18.89,Default,,0,0,0,,Mom died.\NThere was nothing we could do.
+Dialogue: 0,0:11:18.97,0:11:20.77,Default,,0,0,0,,Wanin!
+Dialogue: 0,0:11:22.29,0:11:23.93,Default,,0,0,0,,Dad never got over it.
+Dialogue: 0,0:11:24.01,0:11:26.73,Default,,0,0,0,,He didn't play a single mote\Never again...
+Dialogue: 0,0:11:26.81,0:11:29.25,Default,,0,0,0,,and I became the only thing\Nin his life.
+Dialogue: 0,0:11:30.77,0:11:33.05,Default,,0,0,0,,You know, I think your father\Nis just scared
+Dialogue: 0,0:11:33.13,0:11:34.89,Default,,0,0,0,,that if you follow a musical path
+Dialogue: 0,0:11:34.97,0:11:36.57,Default,,0,0,0,,you'll end up like your mother.
+Dialogue: 0,0:11:36.65,0:11:38.21,Default,,0,0,0,,Oh...Layla!
+Dialogue: 0,0:11:39.21,0:11:41.05,Default,,0,0,0,,I want to be the Fairy of Music.
+Dialogue: 0,0:11:41.13,0:11:43.69,Default,,0,0,0,,And I don't want to lose\Neither you guys or my dad.
+Dialogue: 0,0:11:43.77,0:11:45.37,Default,,0,0,0,,That'll never happen, Musa.
+Dialogue: 0,0:11:45.45,0:11:46.69,Default,,0,0,0,,Just give a great show
+Dialogue: 0,0:11:46.77,0:11:49.97,Default,,0,0,0,,and don't worry about\Nanything else, okay?
+Dialogue: 0,0:11:50.05,0:11:52.73,Default,,0,0,0,,Some days are filled\Nwith joy and sunshine,
+Dialogue: 0,0:11:52.81,0:11:54.93,Default,,0,0,0,,days you'll never forget...
+Dialogue: 0,0:12:25.05,0:12:27.73,Default,,0,0,0,,And now, ladies and gentlemen,
+Dialogue: 0,0:12:27.81,0:12:29.33,Default,,0,0,0,,I'd like to invite on stage,
+Dialogue: 0,0:12:29.41,0:12:31.41,Default,,0,0,0,,the most radiant fairy of Alfea...
+Dialogue: 0,0:12:31.49,0:12:32.77,Default,,0,0,0,,Stella!
+Dialogue: 0,0:12:32.85,0:12:36.21,Default,,0,0,0,,And there are moments\Nwhen everything goes just right...
+Dialogue: 0,0:12:36.29,0:12:37.33,Default,,0,0,0,,sort of!
+Dialogue: 0,0:12:37.41,0:12:38.81,Default,,0,0,0,,Now, this is Stella's part.
+Dialogue: 0,0:12:38.89,0:12:40.09,Default,,0,0,0,,My solo will come later.
+Dialogue: 0,0:12:40.17,0:12:41.81,Default,,0,0,0,,Thank you, all!
+Dialogue: 0,0:12:41.89,0:12:44.37,Default,,0,0,0,,#If your smile disappears\Nand you're feeling blue
+Dialogue: 0,0:12:44.45,0:12:47.61,Default,,0,0,0,,#Sing along with the wind\Nthat's blowing
+Dialogue: 0,0:12:47.69,0:12:50.97,Default,,0,0,0,,#There's rhythm inside you\Nthat won't stand still
+Dialogue: 0,0:12:51.05,0:12:54.05,Default,,0,0,0,,#Start to move\Nand you find yourself dancing
+Dialogue: 0,0:12:54.13,0:12:59.93,Default,,0,0,0,,#Spread your arms straight out\Nlike you're capturing the sky
+Dialogue: 0,0:13:00.01,0:13:04.73,Default,,0,0,0,,#It's a song for you and everything\Nwill be as good as can be
+Dialogue: 0,0:13:06.09,0:13:08.57,Default,,0,0,0,,#And it'll seem as if the world\Naround you
+Dialogue: 0,0:13:08.65,0:13:10.85,Default,,0,0,0,,starts to shimmer and glee
+Dialogue: 0,0:13:10.93,0:13:12.21,Default,,0,0,0,,#Oh, yeah!
+Dialogue: 0,0:13:12.29,0:13:17.17,Default,,0,0,0,,#When the going gets tough\Nand you feel too weak
+Dialogue: 0,0:13:17.25,0:13:20.33,Default,,0,0,0,,#You've been waiting to bunch up\Nwith vengeance
+Dialogue: 0,0:13:20.41,0:13:23.17,Default,,0,0,0,,#A moment that'll affect\Nyour whole wide group
+Dialogue: 0,0:13:23.25,0:13:26.29,Default,,0,0,0,,#With some magic and love\Nyou can fix it
+Dialogue: 0,0:13:26.37,0:13:31.53,Default,,0,0,0,,#Lift your head up high\Nand be a shining star tonight
+Dialogue: 0,0:13:31.61,0:13:36.97,Default,,0,0,0,,#It's a song for you and everything\Nwill be as good as can be
+Dialogue: 0,0:13:38.49,0:13:40.81,Default,,0,0,0,,#And it'll seem as if the world\Naround you
+Dialogue: 0,0:13:40.89,0:13:43.05,Default,,0,0,0,,starts to shimmer and glee
+Dialogue: 0,0:13:43.13,0:13:44.77,Default,,0,0,0,,#Oh, yeah!
+Dialogue: 0,0:13:44.85,0:13:48.01,Default,,0,0,0,,#Doo-da-doo doo-da-doo-dee-a
+Dialogue: 0,0:13:48.09,0:13:51.13,Default,,0,0,0,,#Doo-da-doo doo-da-doo-dee-a
+Dialogue: 0,0:13:51.21,0:13:54.37,Default,,0,0,0,,#Doo-da-doo doo-da-doo-dee-a
+Dialogue: 0,0:13:54.45,0:13:57.37,Default,,0,0,0,,#Doo-da-doo doo-da-doo-dee-a
+Dialogue: 0,0:13:57.45,0:14:00.37,Default,,0,0,0,,#Doo-da-doo doo-da-doo-dee-a
+Dialogue: 0,0:14:00.45,0:14:03.53,Default,,0,0,0,,#Doo-da-doo doo-da-doo-dee-a
+Dialogue: 0,0:14:03.61,0:14:06.41,Default,,0,0,0,,#Doo-da-doo doo-da-doo-dee-a
+Dialogue: 0,0:14:06.49,0:14:09.85,Default,,0,0,0,,#Doo-da-doo doo-da-doo-dee-a
+Dialogue: 0,0:14:14.25,0:14:15.73,Default,,0,0,0,,Bye! You've been wonderful...
+Dialogue: 0,0:14:15.81,0:14:17.49,Default,,0,0,0,,Woopsy!
+Dialogue: 0,0:14:17.57,0:14:20.21,Default,,0,0,0,,MICROPHONE FEEDBACK
+Dialogue: 0,0:14:20.29,0:14:22.65,Default,,0,0,0,,Sorry..hihi...
+Dialogue: 0,0:14:22.73,0:14:24.53,Default,,0,0,0,,EVERYONEE GROANS
+Dialogue: 0,0:14:29.93,0:14:32.97,Default,,0,0,0,,And now, to honour\Nthe founders of Red Fountain,
+Dialogue: 0,0:14:33.05,0:14:35.73,Default,,0,0,0,,our Specialists will perform for you\Nthis evening...
+Dialogue: 0,0:14:35.81,0:14:38.57,Default,,0,0,0,,the traditional...fire dance!
+Dialogue: 0,0:15:03.41,0:15:06.93,Default,,0,0,0,,Mm...where is that cute babe\NI saw this morning?
+Dialogue: 0,0:15:09.45,0:15:11.85,Default,,0,0,0,,Brandon,\Nyou're not paying attention!
+Dialogue: 0,0:15:11.93,0:15:13.33,Default,,0,0,0,,Ouch!
+Dialogue: 0,0:15:15.93,0:15:17.33,Default,,0,0,0,,(GRUMBLE) Aaaah...
+Dialogue: 0,0:15:17.41,0:15:18.81,Default,,0,0,0,,There's my bait!
+Dialogue: 0,0:15:18.89,0:15:21.05,Default,,0,0,0,,Musa won't be able to\Nturn down the challenge...
+Dialogue: 0,0:15:21.13,0:15:23.93,Default,,0,0,0,,and I'll get to humiliate her\Nin front of everyone!
+Dialogue: 0,0:15:24.01,0:15:25.45,Default,,0,0,0,,EVIL CHUCKLE
+Dialogue: 0,0:15:25.53,0:15:28.65,Default,,0,0,0,,Those lights are for me.\NMy big moment has arrived..
+Dialogue: 0,0:15:28.73,0:15:30.77,Default,,0,0,0,,Here, let me freshen you up.
+Dialogue: 0,0:15:30.85,0:15:32.57,Default,,0,0,0,,Relax, girl. You'll do great!
+Dialogue: 0,0:15:33.61,0:15:36.33,Default,,0,0,0,,It's just the first note.\NI'm afraid I'm gonna lose it.
+Dialogue: 0,0:15:39.77,0:15:42.89,Default,,0,0,0,,Hey Musa! The Elf Muses\Ncame to hear your solo.
+Dialogue: 0,0:15:42.97,0:15:44.53,Default,,0,0,0,,Shouldn't tell her that...Ahh...
+Dialogue: 0,0:15:44.61,0:15:46.29,Default,,0,0,0,,Ladies and gentlemen,
+Dialogue: 0,0:15:46.37,0:15:48.21,Default,,0,0,0,,fairies, witches and specialists...
+Dialogue: 0,0:15:48.29,0:15:50.01,Default,,0,0,0,,Uh oh, she's gonna lose her note.
+Dialogue: 0,0:15:50.09,0:15:51.69,Default,,0,0,0,,It is with greatest pride,
+Dialogue: 0,0:15:51.77,0:15:54.49,Default,,0,0,0,,that I present to you\Nour next performer,
+Dialogue: 0,0:15:54.57,0:15:56.73,Default,,0,0,0,,the real star of this evening...
+Dialogue: 0,0:15:56.81,0:15:58.61,Default,,0,0,0,,Please mom, be with me now...
+Dialogue: 0,0:15:58.69,0:16:00.85,Default,,0,0,0,,Please welcome...Musa!
+Dialogue: 0,0:16:00.97,0:16:02.69,Default,,0,0,0,,CHEERING AS MUSA CLEARS HER THROAT
+Dialogue: 0,0:16:10.77,0:16:12.69,Default,,0,0,0,,Huh?!
+Dialogue: 0,0:16:12.77,0:16:15.09,Default,,0,0,0,,Oh...
+Dialogue: 0,0:16:15.17,0:16:18.53,Default,,0,0,0,,This is a song I wrote called\N"A sky without moon and stars"
+Dialogue: 0,0:16:29.05,0:16:34.29,Default,,0,0,0,,#There's an emptiness you left
+Dialogue: 0,0:16:34.37,0:16:38.61,Default,,0,0,0,,#No one else can ever fill
+Dialogue: 0,0:16:38.69,0:16:43.97,Default,,0,0,0,,#Now you're gone and in my heart
+Dialogue: 0,0:16:44.05,0:16:48.61,Default,,0,0,0,,#There's a pain that just won't heal
+Dialogue: 0,0:16:49.65,0:16:53.61,Default,,0,0,0,,#Here in this silence
+Dialogue: 0,0:16:53.69,0:16:56.05,Default,,0,0,0,,#I hear your voice
+Dialogue: 0,0:16:56.13,0:16:58.85,Default,,0,0,0,,#Ringing in my ear
+Dialogue: 0,0:16:58.93,0:17:04.93,Default,,0,0,0,,#Now that I know\NYou're not here with me
+Dialogue: 0,0:17:05.01,0:17:09.89,Default,,0,0,0,,#The things I did mean nothing now
+Dialogue: 0,0:17:09.97,0:17:14.53,Default,,0,0,0,,#I'm like a frozen river that
+Dialogue: 0,0:17:14.61,0:17:17.05,Default,,0,0,0,,#Can flow no more
+Dialogue: 0,0:17:17.13,0:17:18.97,Default,,0,0,0,,#I'm here alone
+Dialogue: 0,0:17:19.05,0:17:24.33,Default,,0,0,0,,#Under a sky without moon and stars
+Dialogue: 0,0:17:24.41,0:17:28.85,Default,,0,0,0,,#I'm here without you by my side
+Dialogue: 0,0:17:28.93,0:17:30.09,Default,,0,0,0,,There you go, little one.
+Dialogue: 0,0:17:30.17,0:17:34.13,Default,,0,0,0,,Tissues for the sensitive souls...
+Dialogue: 0,0:17:34.21,0:17:38.01,Default,,0,0,0,,#Oh, no, no, no
+Dialogue: 0,0:17:38.09,0:17:42.13,Default,,0,0,0,,#Under a sky without moon and stars
+Dialogue: 0,0:17:42.21,0:17:44.33,Default,,0,0,0,,Oh, ahh...
+Dialogue: 0,0:17:44.41,0:17:45.69,Default,,0,0,0,,CHEERING
+Dialogue: 0,0:17:49.49,0:17:51.21,Default,,0,0,0,,Ahh! Ha ha, woah!
+Dialogue: 0,0:17:57.81,0:17:59.21,Default,,0,0,0,,Agh!
+Dialogue: 0,0:18:00.29,0:18:01.73,Default,,0,0,0,,Dad! Oh no!
+Dialogue: 0,0:18:01.81,0:18:03.21,Default,,0,0,0,,ahh
+Dialogue: 0,0:18:03.29,0:18:04.77,Default,,0,0,0,,STORMY CHUCKLES EVILLY
+Dialogue: 0,0:18:04.85,0:18:05.89,Default,,0,0,0,,Hey!
+Dialogue: 0,0:18:05.97,0:18:07.37,Default,,0,0,0,,Ahh...
+Dialogue: 0,0:18:07.45,0:18:08.85,Default,,0,0,0,,You all better relax
+Dialogue: 0,0:18:08.93,0:18:11.33,Default,,0,0,0,,or the old man will lose\Nmore than his hair!
+Dialogue: 0,0:18:11.41,0:18:14.21,Default,,0,0,0,,Musa, I want you, and only you.
+Dialogue: 0,0:18:14.29,0:18:16.53,Default,,0,0,0,,Let my dad go,\Nhe's got nothing to do with this.
+Dialogue: 0,0:18:16.61,0:18:19.21,Default,,0,0,0,,If you love this weak,\Npathetic old man,
+Dialogue: 0,0:18:19.29,0:18:20.69,Default,,0,0,0,,come take his place!
+Dialogue: 0,0:18:20.77,0:18:23.61,Default,,0,0,0,,And if he moves another inch,\Nhe's gonna share your ugly fate!
+Dialogue: 0,0:18:23.69,0:18:25.53,Default,,0,0,0,,Alright, Stormy.\NYou asked for it.
+Dialogue: 0,0:18:25.61,0:18:27.89,Default,,0,0,0,,I'll take you on! Magic Winx!
+Dialogue: 0,0:18:35.61,0:18:37.01,Default,,0,0,0,,Fire away, Musa.
+Dialogue: 0,0:18:37.09,0:18:39.85,Default,,0,0,0,,But think what your sonic bombs\Nwill do to these people...
+Dialogue: 0,0:18:39.93,0:18:42.41,Default,,0,0,0,,Do you really want to hurt them?
+Dialogue: 0,0:18:42.49,0:18:44.21,Default,,0,0,0,,Hmm...
+Dialogue: 0,0:18:44.29,0:18:46.37,Default,,0,0,0,,Musa, please.
+Dialogue: 0,0:18:51.45,0:18:53.77,Default,,0,0,0,,No, Musa! Don't give in to her.
+Dialogue: 0,0:18:56.41,0:18:57.81,Default,,0,0,0,,Good, Musa. We both know
+Dialogue: 0,0:18:57.89,0:18:59.37,Default,,0,0,0,,who's the strongest one here.
+Dialogue: 0,0:18:59.45,0:19:02.37,Default,,0,0,0,,Listen, I need each\Nand every one of you to help me.
+Dialogue: 0,0:19:02.45,0:19:04.13,Default,,0,0,0,,Let's all sing together.
+Dialogue: 0,0:19:04.21,0:19:06.81,Default,,0,0,0,,What? You think\NMusa's got all her wits about her?
+Dialogue: 0,0:19:06.89,0:19:08.81,Default,,0,0,0,,Huh?!
+Dialogue: 0,0:19:08.89,0:19:10.93,Default,,0,0,0,,A sad song! How appropriate!
+Dialogue: 0,0:19:11.01,0:19:13.89,Default,,0,0,0,,Sing! Come on, you idiots!
+Dialogue: 0,0:19:13.97,0:19:16.41,Default,,0,0,0,,Do what Musa says!\NSing along, everyone!
+Dialogue: 0,0:19:16.49,0:19:19.09,Default,,0,0,0,,Trust Musa!\NShe knows what she's doing.
+Dialogue: 0,0:19:19.17,0:19:21.01,Default,,0,0,0,,Come on, sing!
+Dialogue: 0,0:19:25.33,0:19:26.97,Default,,0,0,0,,That's it! Don't be shy!
+Dialogue: 0,0:19:27.05,0:19:29.05,Default,,0,0,0,,Is this supposed to\Nprove something?
+Dialogue: 0,0:19:34.13,0:19:36.93,Default,,0,0,0,,Musa is channeling\Nthe profound powers of music.
+Dialogue: 0,0:19:37.01,0:19:39.17,Default,,0,0,0,,That witch's evil soul\Nwill be overpowered.
+Dialogue: 0,0:19:39.25,0:19:43.97,Default,,0,0,0,,Ah...\NI feel the strength of your song!
+Dialogue: 0,0:19:46.81,0:19:49.41,Default,,0,0,0,,Oh no!\NWhat's happening to my powers?
+Dialogue: 0,0:19:52.37,0:19:54.77,Default,,0,0,0,,Agh! Oh no!
+Dialogue: 0,0:19:54.85,0:19:58.69,Default,,0,0,0,,Curse you, Musa...
+Dialogue: 0,0:19:58.77,0:20:01.09,Default,,0,0,0,,Stormy has left the building!
+Dialogue: 0,0:20:01.17,0:20:03.73,Default,,0,0,0,,Noooo!
+Dialogue: 0,0:20:03.81,0:20:05.37,Default,,0,0,0,,LAUGHTER AND CHEERS
+Dialogue: 0,0:20:09.93,0:20:11.33,Default,,0,0,0,,MUSA SIGHS WITH RELIEF
+Dialogue: 0,0:20:11.41,0:20:13.57,Default,,0,0,0,,Musa! That was so cool!
+Dialogue: 0,0:20:13.65,0:20:16.09,Default,,0,0,0,,CHEERING
+Dialogue: 0,0:20:20.09,0:20:21.77,Default,,0,0,0,,The magic was so strong.
+Dialogue: 0,0:20:21.85,0:20:23.69,Default,,0,0,0,,-You think Stormy is...\N-Mm. Don't worry.
+Dialogue: 0,0:20:23.77,0:20:25.97,Default,,0,0,0,,The magic of a love song\Nhas never hurt anybody.
+Dialogue: 0,0:20:26.05,0:20:28.65,Default,,0,0,0,,You'll see!\NWe'll hear from Stormy yet.
+Dialogue: 0,0:20:28.73,0:20:31.25,Default,,0,0,0,,Sir, are you okay? Are you hurt?
+Dialogue: 0,0:20:34.77,0:20:36.17,Default,,0,0,0,,Ahem. Thanks Riven...
+Dialogue: 0,0:20:36.25,0:20:38.13,Default,,0,0,0,,I was wrong about you.
+Dialogue: 0,0:20:42.17,0:20:43.97,Default,,0,0,0,,Dad...Riven...
+Dialogue: 0,0:20:53.53,0:20:55.81,Default,,0,0,0,,And now it's over.
+Dialogue: 0,0:20:55.89,0:20:57.81,Default,,0,0,0,,I gave my first concert.
+Dialogue: 0,0:20:57.89,0:21:00.05,Default,,0,0,0,,And you were right:\NI trusted my audience
+Dialogue: 0,0:21:00.13,0:21:02.13,Default,,0,0,0,,and everything else\Nfell into place.
+Dialogue: 0,0:21:02.21,0:21:04.45,Default,,0,0,0,,The power of music\Nis truly magical!
+Dialogue: 0,0:21:04.53,0:21:06.33,Default,,0,0,0,,After all that had happened to us,
+Dialogue: 0,0:21:06.41,0:21:08.09,Default,,0,0,0,,I thought music divided people...
+Dialogue: 0,0:21:08.17,0:21:09.73,Default,,0,0,0,,but today I realized...
+Dialogue: 0,0:21:09.81,0:21:12.61,Default,,0,0,0,,that's not true at all!
+Dialogue: 0,0:21:12.69,0:21:15.01,Default,,0,0,0,,In our next episode of Winx Club:
+Dialogue: 0,0:21:15.09,0:21:18.05,Default,,0,0,0,,The fairies travel to Gardenia\Nfor Halloween.
+Dialogue: 0,0:21:18.13,0:21:20.41,Default,,0,0,0,,Blooms old enemy Mitzy
+Dialogue: 0,0:21:20.49,0:21:21.89,Default,,0,0,0,,is up to no good,
+Dialogue: 0,0:21:21.97,0:21:24.21,Default,,0,0,0,,and Jolly predicts imminent doom.
+Dialogue: 0,0:21:24.29,0:21:25.53,Default,,0,0,0,,And the house,
+Dialogue: 0,0:21:25.61,0:21:27.89,Default,,0,0,0,,is it really bewitched?
